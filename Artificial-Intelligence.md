@@ -1,5 +1,7 @@
 <!-- markdownlint-disable MD041 -->
 
+![The AI Value Chain](img/Artificial-Intelligence-0.png)
+
 ![Artificial Intelligence](img/Artificial-Intelligence-1.png)
 
 ## Intelligence artificielle
